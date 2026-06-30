@@ -1,4 +1,4 @@
-# Chess - Spec Driven Development Para FrontEnd
+# Chess - ed4 / Trabalho final
 
 ## Este repositório contém as especificações para a criação do site "Chess", seguindo as seguintes orientações:
 
